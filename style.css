@@ -1,0 +1,537 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+body{
+    background-color: black;
+}
+.main{
+    background-image: url(asset/image/bg.jpg);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 70vh;
+    width: 100%;
+    position: relative;
+}
+.main .box{
+    height: 70vh;
+    width: 100%;
+    opacity: 0.44;
+    background-color: black;
+    top: 0;
+    position: absolute;
+}
+nav{
+  max-width: 60vw;
+  justify-content: space-between;
+  margin:  auto;
+  display: flex;
+  align-items: center;
+  height: 62px;
+}
+nav img{
+    color: red;
+   width: 114px;
+    position: relative;
+    z-index: 10;
+}
+nav button{
+    cursor: pointer;
+    font-size: 14px;
+    position: relative;
+    z-index: 10;
+    padding: 10px;
+    font-weight: 700;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 80vh;
+    width: 100%;
+    position: relative;
+    color: white;
+    padding: 5px;
+    gap: 28px;
+   
+}
+.hero> :first-child{
+    font-family: "Martel Sans", sans-serif;
+    font-weight: 900;
+    font-size: 48px;
+    text-align: center;
+}
+.hero :nth-child(2){
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+}
+.hero :nth-child(3){
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+.seperation{
+    height: 6px;
+    width: 100%;
+    background-color: rgba(48, 46, 46, 0.94);
+    /* margin: 20px 0; */
+}
+#butt{
+    /* display: flex; */
+    /* flex-direction: row; */
+}
+.btn{
+    padding: 8px;
+    border: 1px solid rgb(119, 114, 114);
+    background-color: transparent;
+    color: white;
+    border-radius: 6px;
+    font: 17px;
+}
+.btn-red{
+    padding: 8px;
+    background-color: rgb(250, 16, 16);
+    color: white;
+    font-weight: bolder;
+    border-radius: 6px;
+    font-size: 17px;
+    border: 2px solid rgb(250, 16, 16);
+    cursor: pointer;
+}
+#btn-get{
+   
+    padding: 5px 15px 5px 5px;
+    gap: 12px;
+    font-weight: 500;
+}
+
+.hero input{
+    border: 1px solid rgb(119, 114, 114);
+    border-radius: 6px;
+    padding: 9px 25px;
+    font-weight: 400;
+    font-size: 17px;
+    background-color: rgba(36, 35, 35, 0.4);
+    color: whitesmoke;
+}
+.first{
+    display: flex;
+    justify-content: center;
+    /* flex-wrap: wrap; */
+    align-items: center;
+    flex-direction: row;
+    max-width: 70vw;
+    margin: auto;
+    /* height: 80vh;
+    width: 80vw; */
+    /* position: relative; */
+    color: white;
+    padding: 60px;
+    gap: 28px; 
+}
+.first .image{
+   position: relative;
+}
+.image img{
+   width: 555px;
+   position: relative;
+   z-index:10;
+}
+.image video{
+     width: 422px;
+    position: absolute;
+    top: 75px;
+    right: 65px;
+}
+.fnt{
+   font-family: "Martel Sans", sans-serif;
+   font-weight: 500;
+   display: flex;
+   flex-direction: column;
+   padding: 10px;
+   /* text-align: center; */
+   font-size: 20px;
+}
+#fnt1{
+    font-size: 45px;
+    font-weight: 900;
+}
+.seperation{
+    height: 6px;
+    width: 100%;
+    background-color: rgba(48, 46, 46, 0.94);
+    /* margin: 20px 0; */
+}
+#image3 video{
+    position: absolute;
+    width: 19px;
+    top: 28px;
+    right: 65px;
+}
+.faq{
+    background: black;
+    color: white;
+    margin: 16px 1px 1px 4px;
+    /* text-align: center; */
+}
+.faqbox{
+    display: flex;
+    transition: all 0.75s ease-in-out;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 70vw;
+    background-color: rgb(70, 67, 67);
+    margin: auto;
+   font-weight: 500;
+   font-size: 17px;
+    padding: 24px;
+   margin-top: 20px;
+   cursor: pointer;
+   opacity: 0.6;
+}
+.faqbox:hover{
+    opacity: 1;
+}
+.faqbox svg{
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    cursor: pointer;
+}
+h2{
+    font-family: "Martel Sans", sans-serif;
+    font-weight: 900;
+    font-size: 2.6em;
+    text-align: center;
+}
+.footer{
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-size: 20px;
+    font-weight: 400;
+}
+.email{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.email input{
+    border: 1px solid rgb(119, 114, 114);
+    border-radius: 6px;
+    padding: 16px 24px;
+    font-weight: 400;
+    font-size: 20px;
+    background-color: rgba(36, 35, 35, 0.4);
+    color: rgb(238, 228, 228);
+}
+.email button{
+    font-size: 20px;
+    padding: 16px 24px;
+}
+footer{
+    margin-top: 100px;
+}
+.end div{
+    color: white;
+    margin-left: 115px;
+}
+.endlist{
+    display: grid;
+    grid-template-columns: auto auto auto;
+  margin-left: 100px;
+  padding: 10px;
+}  
+.endlist li a{
+    color: white;
+    font-weight: 300;
+    font-size: small;
+    /* padding: 10px; */
+}
+.end .endlist li{
+    padding: 10px;
+}
+.lan{
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    border: 1px solid white;
+    max-width: 120px;
+    border-radius: 5px;
+    background-color: rgba(32, 25, 25, 0.803);
+    height: 35px;
+    padding: 0.05rem;
+    font-size: 20px;
+    font-weight: 400;
+}
+#lang{
+    background-color: transparent;
+    border: transparent;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+}
+.net{
+    margin: 25px 0;
+    font-size: small;
+    font-weight: 100;
+}
+@media screen and (max-width: 600px) {
+   .first{
+      display: flex;
+      flex-wrap: wrap;
+   }
+   .image img{
+    width: 187px;
+    position: relative;
+    z-index:10;
+ }
+ .image video{
+    width: 136px;
+    position: absolute;
+    top: 33px;
+    right: 29px;
+}
+#fnt1{
+    font-size: 22px;
+    font-weight: 900;
+    flex-direction: column;
+    flex-wrap: wrap;
+    padding: 0px;
+}
+.fnt{
+    font-family: "Martel Sans", sans-serif;
+        font-weight: 500;
+        display: flex;
+        flex-direction: column;
+        padding: 3px 0px;
+        text-align: center;
+        font-size: 17px;
+ }
+nav img{
+    color: red;
+    width: 6em;
+    position: relative; 
+    z-index: 10;
+    padding: 1px 66px 5px 0px;
+    display: flex;
+    justify-content: space-between;
+    margin: 0px 39px 0px -39px;
+}
+/* #butt{
+    display: flex;
+    flex-direction: row;
+} */
+nav button{
+    cursor: pointer;
+    font-size: 14px;
+    position: relative;
+    z-index: 10;
+    padding: 10px;
+    font-weight: 700;
+}
+.hero{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    flex-wrap: wrap;
+    height: 80vh;
+    width: 100%;
+    position: relative;
+    color: white;
+    padding: 0px;
+    gap: 2px;   
+}
+.hero> :first-child{
+    font-family: "Martel Sans", sans-serif;
+    font-weight: 900;
+    font-size: 17px;
+    text-align: center;
+    flex-wrap: wrap;
+}
+.hero :nth-child(2){
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    padding: 0.5em;
+    font-size: 11px;
+    text-align: center;
+}
+.hero :nth-child(3){
+    font-family: "Poppins", sans-serif;
+    font-weight: 500;
+    font-size: 11px;
+    text-align: center;
+    padding: 0.5em 0.5em 2em 0.5em;
+}
+.hero input{
+    border: 1px solid rgb(119, 114, 114);
+    border-radius: 6px;
+    padding: 0.5rem 8rem 0.5rem 2rem;
+    font-weight: 400;
+    font-size: 17px;
+    background-color: rgba(36, 35, 35, 0.4);
+    color: whitesmoke;
+    margin: 0px 7px;
+}
+.btn-red{
+    padding: 8px;
+    background-color: rgb(250, 16, 16);
+    color: white;
+    font-weight: bolder;
+    border-radius: 2px;
+    font-size: 17px;
+    border: 2px solid rgb(250, 16, 16);
+    cursor: pointer;
+}
+#btn-get{
+    display: flex; 
+    /*justify-content: center;
+    align-items: center; */
+    padding: 7px 15px 7px 15px;
+    gap: 12px;
+    margin: auto;
+    margin-top: 1.5rem;
+    font-weight:600;
+}
+h2{
+    font-family: "Martel Sans", sans-serif;
+    font-weight: 900;
+    font-size: 1.3rem;
+    text-align: left;
+}
+.faq{
+    background: black;
+    color: white;
+    
+    margin: 16px 1px 1px 1px;
+}
+.faqbox{
+    display: flex;
+    transition: all 0.75s ease-in-out;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 100%;
+    background-color: rgb(70, 67, 67);
+    margin: 14px 7px 2px 7px;
+    font-weight: 600;
+    font-size: 11px;
+    padding: 12px;
+    margin-top: 6px;
+    cursor: pointer;
+    opacity: 0.6;
+}
+.faqbox:hover{
+    opacity: 1;
+}
+.faqbox svg{
+    color: white;
+    font-size: 24px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.footer {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-size: 0.9rem;
+    font-weight: 400;
+}
+.email {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+.email input {
+    border: 1px solid rgb(119, 114, 114);
+    border-radius: 3px;
+    padding: 9px 105px;
+    font-weight: 400;
+    font-size: 7px;
+    background-color: rgba(36, 35, 35, 0.4);
+    color: rgb(238, 228, 228);
+}
+.email button {
+    font-size: 8px;
+    padding: 9px 22px;
+    margin-top: 12px;
+    margin-bottom: 12px;
+}
+footer{
+    margin-top: 20px;
+}
+.end div{
+    color: white;
+    margin-left: 7px;
+    margin-top: 41px;
+}
+.endlist {
+    display: flex;
+    margin-left: 1px;
+    padding: 0px;
+    flex-direction: column;
+}
+.endlist li a{
+    color: white;
+    font-weight: 300;
+    font-size: small;
+    /* padding: 10px; */
+}
+.end .endlist li{
+    padding: 7px;
+}
+.lan {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+    border: 1px solid #aea8a8;
+    max-width: 104px;
+    border-radius: 5px;
+    background-color: rgba(32, 25, 25, 0.803);
+    height: 23px;
+    /* padding: 0.05rem; */
+    /* font-size: 20px; */
+    /* font-weight: 400; */
+}
+#lang {
+    background-color: transparent;
+    border: transparent;
+    color: white;
+    font-size: 9px;
+    font-weight: 500;
+}
+#nav-btn{
+    display: inline-flex;
+}
+.btn {
+    padding: 3px 6px;
+    border: 1px solid rgb(119, 114, 114);
+    background-color: transparent;
+    color: white;
+    border-radius: 6px;
+    font: 15px;
+   margin-right: 8px;
+}
+.btn-red {
+    padding: -3px 7px;
+    background-color: rgb(250, 16, 16);
+    color: white;
+    font-weight: bolder;
+    border-radius: 2px;
+    font-size: 9px;
+    border: 2px solid rgb(250, 16, 16);
+    cursor: pointer;
+    text-wrap: nowrap;
+}
+}
